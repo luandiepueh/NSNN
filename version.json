@@ -1,18 +1,18 @@
 {
-  "version": "NS1.0.9",
-  "release_date": "2026-11-28",
-  "download_url": "https://github.com/luandiepueh/NSNN/releases/download/NS1.0.9/NSNN_NS1.0.9.zip",
+  "version": "NS1.0.10",
+  "release_date": "2026-11-30",
+  "download_url": "https://github.com/luandiepueh/NSNN/releases/download/NS1.0.10/NSNN_NS1.0.10.zip",
   "changelog": [
-    "Giấy rút dự toán: ô Nghiệp vụ mẫu lên thanh đầu; chọn Nguồn là danh sách tự mở, món đơn vị hay chi lên đầu (Hay dùng). Nguồn 13 và 12 mỗi nguồn còn 2 nhóm (Chi tự chủ: Lương, tiền công, chi phí khác / Vật tư và dịch vụ; Chi không tự chủ: Vật tư và dịch vụ / Chi phí khác), mỗi nhóm có sẵn các món theo tiểu mục. Nguồn 14, 18 chỉ hiện món của nguồn đó",
-    "Chọn nghiệp vụ mẫu điền thẳng vào dòng hạch toán đang trống, không thêm dòng thừa",
-    "Nhận chứng từ Kho bạc (PDF): danh sách Đã nhận theo năm đang làm (có nút Mọi năm); đọc được giấy rút dự toán mẫu cũ 16a1 để kiểm tra lại dữ liệu năm 2025",
-    "Dự trù, quyết toán của đơn vị con: tải tệp Excel mẫu (bảng tự thêm dòng, in vừa một trang A4), nhận lại tệp đã điền, duyệt / trả lại, xuất Mẫu 20 từ Danh sách chi tiền",
-    "Số dư đầu năm: đã chốt thì không lưu đè (Kế toán trưởng mở lại, ghi lý do); thêm cột đối tượng cho tạm ứng, phải thu, phải trả; sổ theo dõi tạm ứng TK 141",
-    "Kho vật liệu TK 152 dùng chung phân hệ công cụ dụng cụ; kiểm kê quỹ, kiểm kê công cụ lập phiếu xử lý thừa thiếu",
-    "Bảo mật: vai trò Chỉ xem; đăng nhập sai 5 lần khóa 5 phút; bản cập nhật có chữ ký số, chữ ký sai không tự cài",
-    "Tài sản: nhập lại năm trước khi đã khai số dư chuyển sang năm sau; năm 2025 tính hao mòn theo số năm cũ"
+    "Cập nhật phần mềm: sửa lỗi “CERTIFICATE_VERIFY_FAILED” trên máy thiếu chứng chỉ gốc của Windows hoặc mạng cơ quan quét HTTPS (máy đang dùng bản cũ báo lỗi này cần cài tay bản này một lần)",
+    "Khóa sổ cả năm: chặn lập, sửa, xóa, duyệt mọi chứng từ của năm đã khóa, kể cả chứng từ chỉnh lý tháng 01 năm sau; mọi trang báo “Năm … đã khóa sổ”, ẩn nút lập chứng từ",
+    "Công việc cuối năm chia từng bước dạng thẻ: Tổng hợp chỉnh lý → Chênh lệch thu, chi → Kết chuyển → Phân phối → Khóa sổ → Chuyển số dư; nút của mỗi bước ở thanh đầu trang, có nút Bước sau",
+    "Bản in: cụm ký tên luôn đi cùng dữ liệu — tự thu gọn cho vừa một trang, hoặc đưa người cuối cùng sang trang sau cùng chữ ký (bảng lương, tiền lễ, chứng từ, sổ)",
+    "Lương: lập bộ chứng từ chi lương chọn được ngày chi (gợi ý theo tháng trước), không cố định cuối tháng; lương tháng 12 chi đầu tháng 01 tự ghi chỉnh lý niên độ cũ",
+    "Nghiệp vụ Nộp hoàn trả NS: chọn giấy rút gốc, phần mềm lập trọn bộ chứng từ hoàn trả trong năm hoặc trong thời gian chỉnh lý; chuyển khoản chọn được tài khoản tiền gửi",
+    "Cuối năm: Tổng hợp chỉnh lý lập phiếu 31/12 cho giấy rút tháng 01; bổ sung khoản tất toán trong chỉnh lý vào số dư đầu năm sau; Bảng cân đối có công tắc “Thời gian chỉnh lý”",
+    "Tài sản: Nhận bàn giao tài sản, công cụ dụng cụ (Nợ 211 / Có 214, Có 5111)"
   ],
-  "sha256": "b9bfbbd8f0d1204ee8ae119edea5896ca21bae7d19530a0b610c53a0ef56e573",
-  "size": 23301650,
-  "signature": "rLKwfR1SdysiEkiLzHxSUgkn01a2mEGzrsIXBqFcBH7P1QwLrPdrsg/BNldSxZtlYtfhoL2a5JHiX7jxPPfCAg=="
+  "sha256": "a7ab594159a7e9d5b4602ca9bdc05fb1d3f5d04783a9993536675f02c25e9d3b",
+  "size": 23550677,
+  "signature": "GURghomvy2SuZFBivqDdfAjY2Msgt7HGi/E5vWe6u+B1kLbP4hWDvl2P1O+P9vcrRt5cAdgffqclQ1Xmp6ghDg=="
 }
