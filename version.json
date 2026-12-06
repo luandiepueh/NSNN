@@ -1,18 +1,18 @@
 {
-  "version": "NS1.0.10",
-  "release_date": "2026-11-30",
-  "download_url": "https://github.com/luandiepueh/NSNN/releases/download/NS1.0.10/NSNN_NS1.0.10.zip",
+  "version": "NS1.0.11",
+  "release_date": "2026-12-06",
+  "download_url": "https://github.com/luandiepueh/NSNN/releases/download/NS1.0.11/NSNN_NS1.0.11.zip",
   "changelog": [
-    "Cập nhật phần mềm: sửa lỗi “CERTIFICATE_VERIFY_FAILED” trên máy thiếu chứng chỉ gốc của Windows hoặc mạng cơ quan quét HTTPS (máy đang dùng bản cũ báo lỗi này cần cài tay bản này một lần)",
-    "Khóa sổ cả năm: chặn lập, sửa, xóa, duyệt mọi chứng từ của năm đã khóa, kể cả chứng từ chỉnh lý tháng 01 năm sau; mọi trang báo “Năm … đã khóa sổ”, ẩn nút lập chứng từ",
-    "Công việc cuối năm chia từng bước dạng thẻ: Tổng hợp chỉnh lý → Chênh lệch thu, chi → Kết chuyển → Phân phối → Khóa sổ → Chuyển số dư; nút của mỗi bước ở thanh đầu trang, có nút Bước sau",
-    "Bản in: cụm ký tên luôn đi cùng dữ liệu — tự thu gọn cho vừa một trang, hoặc đưa người cuối cùng sang trang sau cùng chữ ký (bảng lương, tiền lễ, chứng từ, sổ)",
-    "Lương: lập bộ chứng từ chi lương chọn được ngày chi (gợi ý theo tháng trước), không cố định cuối tháng; lương tháng 12 chi đầu tháng 01 tự ghi chỉnh lý niên độ cũ",
-    "Nghiệp vụ Nộp hoàn trả NS: chọn giấy rút gốc, phần mềm lập trọn bộ chứng từ hoàn trả trong năm hoặc trong thời gian chỉnh lý; chuyển khoản chọn được tài khoản tiền gửi",
-    "Cuối năm: Tổng hợp chỉnh lý lập phiếu 31/12 cho giấy rút tháng 01; bổ sung khoản tất toán trong chỉnh lý vào số dư đầu năm sau; Bảng cân đối có công tắc “Thời gian chỉnh lý”",
-    "Tài sản: Nhận bàn giao tài sản, công cụ dụng cụ (Nợ 211 / Có 214, Có 5111)"
+    "Lương từ giấy rút Kho bạc: lập bộ chứng từ lương ghi tổng lương (thực nhận + phần người lao động đóng bảo hiểm + thuế TNCN) khi có giấy rút nộp BHXH cùng tháng; “Nhận tất cả” tự lập bộ lương",
+    "Lương: bảng chi chia 3 bước (Bảng tính → Kiểm tra, duyệt → Chứng từ, chi trả), nhập số kiểu bảng tính, bấm vào số tiền xem cách tính và so với tháng trước; Mẫu khoản chi gộp cách tính và lịch nhắc",
+    "Thuế TNCN: xuất tệp XML tờ khai quyết toán 05/QTT-TNCN để nhập vào HTKK",
+    "Lập dự toán năm sau: quỹ lương tính theo từng tháng (nâng bậc, vượt khung, người thôi hưởng lương, lương cơ sở dự kiến), cột tăng/giảm %, đối chiếu với dự toán được giao, bảng phân khai theo hoạt động lấy được từ dự trù đơn vị con",
+    "Nhanh hơn: trang chủ và Nhận chứng từ Kho bạc mở nhanh hơn nhiều khi có nhiều chứng từ",
+    "Thiết lập chung gom về một trang, menu gọn hơn; khung gợi ý gom bộ chứng từ chỉ hiện một gợi ý phù hợp nhất",
+    "Sao lưu chép kèm tệp PDF Kho bạc; dữ liệu mở được trên máy khác (khóa dữ liệu chung)",
+    "Báo cáo F01-01/BCQT: cột Tự chủ ghi “Giao tự chủ / Không giao tự chủ”"
   ],
-  "sha256": "a7ab594159a7e9d5b4602ca9bdc05fb1d3f5d04783a9993536675f02c25e9d3b",
-  "size": 23550677,
-  "signature": "GURghomvy2SuZFBivqDdfAjY2Msgt7HGi/E5vWe6u+B1kLbP4hWDvl2P1O+P9vcrRt5cAdgffqclQ1Xmp6ghDg=="
+  "sha256": "82b820d11cbd2165c35b71bd813f1869e1e7b86e689ecedc7de2395495f634a2",
+  "size": 23708225,
+  "signature": "7jnpUfRNhMA6KJODr1Zsnr884K/DR6H2ZqatS9xZYk741tIjcqPVmswwPsSeZc4QDg7SQ53bR62q/x07f7+qCw=="
 }

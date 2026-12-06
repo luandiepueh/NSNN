@@ -1,5 +1,19 @@
 [
   {
+    "version": "NS1.0.11",
+    "release_date": "2026-12-06",
+    "changelog": [
+      "Lương từ giấy rút Kho bạc: lập bộ chứng từ lương ghi tổng lương (thực nhận + phần người lao động đóng bảo hiểm + thuế TNCN) khi có giấy rút nộp BHXH cùng tháng; “Nhận tất cả” tự lập bộ lương",
+      "Lương: bảng chi chia 3 bước (Bảng tính → Kiểm tra, duyệt → Chứng từ, chi trả), nhập số kiểu bảng tính, bấm vào số tiền xem cách tính và so với tháng trước; Mẫu khoản chi gộp cách tính và lịch nhắc",
+      "Thuế TNCN: xuất tệp XML tờ khai quyết toán 05/QTT-TNCN để nhập vào HTKK",
+      "Lập dự toán năm sau: quỹ lương tính theo từng tháng (nâng bậc, vượt khung, người thôi hưởng lương, lương cơ sở dự kiến), cột tăng/giảm %, đối chiếu với dự toán được giao, bảng phân khai theo hoạt động lấy được từ dự trù đơn vị con",
+      "Nhanh hơn: trang chủ và Nhận chứng từ Kho bạc mở nhanh hơn nhiều khi có nhiều chứng từ",
+      "Thiết lập chung gom về một trang, menu gọn hơn; khung gợi ý gom bộ chứng từ chỉ hiện một gợi ý phù hợp nhất",
+      "Sao lưu chép kèm tệp PDF Kho bạc; dữ liệu mở được trên máy khác (khóa dữ liệu chung)",
+      "Báo cáo F01-01/BCQT: cột Tự chủ ghi “Giao tự chủ / Không giao tự chủ”"
+    ]
+  },
+  {
     "version": "NS1.0.10",
     "release_date": "2026-11-30",
     "changelog": [
