@@ -1,8 +1,9 @@
 {
-  "version": "NS1.0.11",
-  "release_date": "2026-12-06",
-  "download_url": "https://github.com/luandiepueh/NSNN/releases/download/NS1.0.11/NSNN_NS1.0.11.zip",
+  "version": "NS1.0.12",
+  "release_date": "2026-12-07",
+  "download_url": "https://github.com/luandiepueh/NSNN/releases/download/NS1.0.12/NSNN_NS1.0.12.zip",
   "changelog": [
+    "Bản chính thức thay bản thử NS1.0.11: máy đã cài bản thử nhận thêm các thay đổi dưới đây; máy dùng NS1.0.10 trở về trước nhận đủ như NS1.0.11",
     "Lương từ giấy rút Kho bạc: lập bộ chứng từ lương ghi tổng lương (thực nhận + phần người lao động đóng bảo hiểm + thuế TNCN) khi có giấy rút nộp BHXH cùng tháng; “Nhận tất cả” tự lập bộ lương",
     "Lương: bảng chi chia 3 bước (Bảng tính → Kiểm tra, duyệt → Chứng từ, chi trả), nhập số kiểu bảng tính, bấm vào số tiền xem cách tính và so với tháng trước; Mẫu khoản chi gộp cách tính và lịch nhắc",
     "Thuế TNCN: xuất tệp XML tờ khai quyết toán 05/QTT-TNCN để nhập vào HTKK",
@@ -12,7 +13,7 @@
     "Sao lưu chép kèm tệp PDF Kho bạc; dữ liệu mở được trên máy khác (khóa dữ liệu chung)",
     "Báo cáo F01-01/BCQT: cột Tự chủ ghi “Giao tự chủ / Không giao tự chủ”"
   ],
-  "sha256": "82b820d11cbd2165c35b71bd813f1869e1e7b86e689ecedc7de2395495f634a2",
-  "size": 23708225,
-  "signature": "7jnpUfRNhMA6KJODr1Zsnr884K/DR6H2ZqatS9xZYk741tIjcqPVmswwPsSeZc4QDg7SQ53bR62q/x07f7+qCw=="
+  "sha256": "9133eb2f827083b12076e08225747d87e746f1104dc942164bea161814eaa653",
+  "size": 23707327,
+  "signature": "Bbid0ma3RkoZD6j99Xd/+ql8TjiAFMMyGwYHvQcZOqWTYInq6B5gM2lZfiffHf4jEeJwcSTzFn+PMd+dFYVXAg=="
 }
