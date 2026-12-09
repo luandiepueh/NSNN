@@ -1,5 +1,16 @@
 [
   {
+    "version": "NS1.0.13",
+    "release_date": "2026-12-09",
+    "changelog": [
+      "Thưởng nguồn 18: gợi ý quỹ thưởng bằng 10% quỹ lương ngạch, bậc, chức vụ thực tế (dự toán cao hơn thì nhắc phần thừa phải hủy); chia thưởng cuối năm chọn được xếp loại theo từng quý hoặc từng 6 tháng (ví dụ 3 quý xuất sắc + 1 quý tốt = 1 + 1 + 1 + 0,9); người nghỉ giữa năm vẫn được thưởng theo quý đã làm",
+      "Đợt chi khác: thêm cách tính “Mức theo chức vụ × số tháng” (phụ cấp ban thanh tra nhân dân, tổ…) — mức tự lấy theo chức vụ từng người, đổi chức vụ giữa kỳ tính được hai mức",
+      "Cuối năm: số đầu năm của TK ngoài bảng năm trước (0081x…) tự có theo số dư cuối năm trước, không phải bấm chuyển; lập được quyết định hủy / chuyển nguồn dự toán năm trước sau thời gian chỉnh lý; thêm bước đối chiếu Thông báo phê duyệt quyết toán",
+      "Bản in báo cáo tài chính, báo cáo quyết toán: cụm chữ ký không còn bị tách sang trang sau",
+      "Menu Hệ thống có thêm mục Miễn trừ trách nhiệm (điều khoản sử dụng) — xem gọn trong một màn hình"
+    ]
+  },
+  {
     "version": "NS1.0.12",
     "release_date": "2026-12-07",
     "changelog": [
