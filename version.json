@@ -1,15 +1,18 @@
 {
-  "version": "NS1.0.13",
-  "release_date": "2026-12-09",
-  "download_url": "https://github.com/luandiepueh/NSNN/releases/download/NS1.0.13/NSNN_NS1.0.13.zip",
+  "version": "NS1.0.14",
+  "release_date": "2026-12-16",
+  "download_url": "https://github.com/luandiepueh/NSNN/releases/download/NS1.0.14/NSNN_NS1.0.14.zip",
   "changelog": [
-    "Thưởng nguồn 18: gợi ý quỹ thưởng bằng 10% quỹ lương ngạch, bậc, chức vụ thực tế (dự toán cao hơn thì nhắc phần thừa phải hủy); chia thưởng cuối năm chọn được xếp loại theo từng quý hoặc từng 6 tháng (ví dụ 3 quý xuất sắc + 1 quý tốt = 1 + 1 + 1 + 0,9); người nghỉ giữa năm vẫn được thưởng theo quý đã làm",
-    "Đợt chi khác: thêm cách tính “Mức theo chức vụ × số tháng” (phụ cấp ban thanh tra nhân dân, tổ…) — mức tự lấy theo chức vụ từng người, đổi chức vụ giữa kỳ tính được hai mức",
-    "Cuối năm: số đầu năm của TK ngoài bảng năm trước (0081x…) tự có theo số dư cuối năm trước, không phải bấm chuyển; lập được quyết định hủy / chuyển nguồn dự toán năm trước sau thời gian chỉnh lý; thêm bước đối chiếu Thông báo phê duyệt quyết toán",
-    "Bản in báo cáo tài chính, báo cáo quyết toán: cụm chữ ký không còn bị tách sang trang sau",
-    "Menu Hệ thống có thêm mục Miễn trừ trách nhiệm (điều khoản sử dụng) — xem gọn trong một màn hình"
+    "Trang chủ mới dạng một bàn làm việc liền mạch: bên trái là dự toán theo nguồn — đối tượng rút nhiều nhất của mỗi nguồn hiện ngay dưới tòa nhà của nguồn đó, dưới cùng là tiền còn số dư; bên phải là việc cần làm, việc sắp tới và chứng từ gần đây",
+    "Lương: chức năng “Chuyển tiền không thành công” — ghi nhận người chưa nhận được tiền, nộp hoàn trả ngân sách và theo dõi đến lúc chi lại",
+    "Thưởng định kỳ nguồn 18 chia theo xếp loại năm (kết quả quý, 6 tháng chỉ làm căn cứ xếp loại năm — NĐ 161/2026/NĐ-CP)",
+    "Danh sách chứng từ: lọc theo nguồn và hình thức, xem tổng ngay đầu bảng; chọn nhiều chứng từ để gửi duyệt, duyệt hoặc in một lượt",
+    "Form chứng từ nhắc ngay khi thiếu tiểu mục, nguồn hoặc tổng TK 008 lệch tổng định khoản; lưu một chứng từ thành nghiệp vụ mẫu; nhắc thiếu người ký trước khi in",
+    "Chứng từ chờ giấy Kho bạc: đánh dấu “không cần PDF” hoặc “đã lưu bản giấy” để thôi nhắc",
+    "Cuối năm: giấy rút chỉnh lý lập kèm phiếu 31/12; bảng cân đối năm + chỉnh lý gọn và thẳng cột khi in; sổ chi tiết TK 0081 có khung số liệu năm trước chuyển sang",
+    "Giao diện gọn hơn: trang Sổ, Báo cáo, Hệ thống chia nhóm; ô nhập và ô chọn thống nhất; kéo thả tệp; bảng phím tắt (F1)"
   ],
-  "sha256": "1a2c968f59bab222c0cfc1d3630056d824b7fdf0d446fb1645b3dcf4232ad746",
-  "size": 23823546,
-  "signature": "W74RJdz9YV5yu8xO5HAfaVwa0P+5cZF71B8Apza22nlp/OPvJ8jS7uqBa931SN2pUrHknAwXKHcOtPyx9riFDA=="
+  "sha256": "294f073ed20da9371b745d13c4d60e0801df25e2ad8c79cf1819416e4869a4db",
+  "size": 23935969,
+  "signature": "dpsl0ayGYxJB9UwVOkP8SR8TUTwINV5eCZZjaewd1Jw/qFWkptdhdpcJRskidYtbTkmq6ffzc3w+hRCse6BtCQ=="
 }

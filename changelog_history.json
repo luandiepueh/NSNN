@@ -1,5 +1,19 @@
 [
   {
+    "version": "NS1.0.14",
+    "release_date": "2026-12-16",
+    "changelog": [
+      "Trang chủ mới dạng một bàn làm việc liền mạch: bên trái là dự toán theo nguồn — đối tượng rút nhiều nhất của mỗi nguồn hiện ngay dưới tòa nhà của nguồn đó, dưới cùng là tiền còn số dư; bên phải là việc cần làm, việc sắp tới và chứng từ gần đây",
+      "Lương: chức năng “Chuyển tiền không thành công” — ghi nhận người chưa nhận được tiền, nộp hoàn trả ngân sách và theo dõi đến lúc chi lại",
+      "Thưởng định kỳ nguồn 18 chia theo xếp loại năm (kết quả quý, 6 tháng chỉ làm căn cứ xếp loại năm — NĐ 161/2026/NĐ-CP)",
+      "Danh sách chứng từ: lọc theo nguồn và hình thức, xem tổng ngay đầu bảng; chọn nhiều chứng từ để gửi duyệt, duyệt hoặc in một lượt",
+      "Form chứng từ nhắc ngay khi thiếu tiểu mục, nguồn hoặc tổng TK 008 lệch tổng định khoản; lưu một chứng từ thành nghiệp vụ mẫu; nhắc thiếu người ký trước khi in",
+      "Chứng từ chờ giấy Kho bạc: đánh dấu “không cần PDF” hoặc “đã lưu bản giấy” để thôi nhắc",
+      "Cuối năm: giấy rút chỉnh lý lập kèm phiếu 31/12; bảng cân đối năm + chỉnh lý gọn và thẳng cột khi in; sổ chi tiết TK 0081 có khung số liệu năm trước chuyển sang",
+      "Giao diện gọn hơn: trang Sổ, Báo cáo, Hệ thống chia nhóm; ô nhập và ô chọn thống nhất; kéo thả tệp; bảng phím tắt (F1)"
+    ]
+  },
+  {
     "version": "NS1.0.13",
     "release_date": "2026-12-09",
     "changelog": [
