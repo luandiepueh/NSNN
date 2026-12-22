@@ -1,5 +1,17 @@
 [
   {
+    "version": "NS1.0.15",
+    "release_date": "2026-12-22",
+    "changelog": [
+      "Hộp hỏi khi xóa, xác nhận mới trên toàn phần mềm: xóa có biểu tượng thùng rác, thao tác khó quay lại (ghi đè, khóa sổ, phục hồi…) có cảnh báo và con trỏ đứng sẵn ở nút Hủy; Esc để hủy",
+      "Menu: mở menu thì nền phía sau tối nhẹ cho dễ nhìn; menu Báo cáo chia theo nhóm, rê chuột vào nhóm thì hiện danh sách báo cáo bên phải; rê sang menu khác không còn hai khung đè nhau",
+      "Lương gọn hơn: tab chính và tab con cùng một hàng, số đợt chi hiện ngay trên tab; tiêu đề trang ngắn gọn",
+      "Trang chủ: tòa nhà dự toán thể hiện phần còn lại (tầng đặc = còn lại, nhãn “còn X%”), vượt dự toán tô màu cảnh báo; phần rút cho đối tượng khác ghi “Khác”",
+      "Công cụ, dụng cụ: nhập lại năm trước sau khi đã khai tồn đầu năm sau — đưa tồn đầu về năm làm việc, nhắc khi tồn cuối năm lệch số đã khai",
+      "Thuế TNCN: xem số liệu kê khai theo quý (số người, thu nhập chịu thuế, thuế đã khấu trừ) từ trang thuế cả năm"
+    ]
+  },
+  {
     "version": "NS1.0.14",
     "release_date": "2026-12-16",
     "changelog": [

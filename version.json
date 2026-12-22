@@ -1,18 +1,16 @@
 {
-  "version": "NS1.0.14",
-  "release_date": "2026-12-16",
-  "download_url": "https://github.com/luandiepueh/NSNN/releases/download/NS1.0.14/NSNN_NS1.0.14.zip",
+  "version": "NS1.0.15",
+  "release_date": "2026-12-22",
+  "download_url": "https://github.com/luandiepueh/NSNN/releases/download/NS1.0.15/NSNN_NS1.0.15.zip",
   "changelog": [
-    "Trang chủ mới dạng một bàn làm việc liền mạch: bên trái là dự toán theo nguồn — đối tượng rút nhiều nhất của mỗi nguồn hiện ngay dưới tòa nhà của nguồn đó, dưới cùng là tiền còn số dư; bên phải là việc cần làm, việc sắp tới và chứng từ gần đây",
-    "Lương: chức năng “Chuyển tiền không thành công” — ghi nhận người chưa nhận được tiền, nộp hoàn trả ngân sách và theo dõi đến lúc chi lại",
-    "Thưởng định kỳ nguồn 18 chia theo xếp loại năm (kết quả quý, 6 tháng chỉ làm căn cứ xếp loại năm — NĐ 161/2026/NĐ-CP)",
-    "Danh sách chứng từ: lọc theo nguồn và hình thức, xem tổng ngay đầu bảng; chọn nhiều chứng từ để gửi duyệt, duyệt hoặc in một lượt",
-    "Form chứng từ nhắc ngay khi thiếu tiểu mục, nguồn hoặc tổng TK 008 lệch tổng định khoản; lưu một chứng từ thành nghiệp vụ mẫu; nhắc thiếu người ký trước khi in",
-    "Chứng từ chờ giấy Kho bạc: đánh dấu “không cần PDF” hoặc “đã lưu bản giấy” để thôi nhắc",
-    "Cuối năm: giấy rút chỉnh lý lập kèm phiếu 31/12; bảng cân đối năm + chỉnh lý gọn và thẳng cột khi in; sổ chi tiết TK 0081 có khung số liệu năm trước chuyển sang",
-    "Giao diện gọn hơn: trang Sổ, Báo cáo, Hệ thống chia nhóm; ô nhập và ô chọn thống nhất; kéo thả tệp; bảng phím tắt (F1)"
+    "Hộp hỏi khi xóa, xác nhận mới trên toàn phần mềm: xóa có biểu tượng thùng rác, thao tác khó quay lại (ghi đè, khóa sổ, phục hồi…) có cảnh báo và con trỏ đứng sẵn ở nút Hủy; Esc để hủy",
+    "Menu: mở menu thì nền phía sau tối nhẹ cho dễ nhìn; menu Báo cáo chia theo nhóm, rê chuột vào nhóm thì hiện danh sách báo cáo bên phải; rê sang menu khác không còn hai khung đè nhau",
+    "Lương gọn hơn: tab chính và tab con cùng một hàng, số đợt chi hiện ngay trên tab; tiêu đề trang ngắn gọn",
+    "Trang chủ: tòa nhà dự toán thể hiện phần còn lại (tầng đặc = còn lại, nhãn “còn X%”), vượt dự toán tô màu cảnh báo; phần rút cho đối tượng khác ghi “Khác”",
+    "Công cụ, dụng cụ: nhập lại năm trước sau khi đã khai tồn đầu năm sau — đưa tồn đầu về năm làm việc, nhắc khi tồn cuối năm lệch số đã khai",
+    "Thuế TNCN: xem số liệu kê khai theo quý (số người, thu nhập chịu thuế, thuế đã khấu trừ) từ trang thuế cả năm"
   ],
-  "sha256": "294f073ed20da9371b745d13c4d60e0801df25e2ad8c79cf1819416e4869a4db",
-  "size": 23935969,
-  "signature": "dpsl0ayGYxJB9UwVOkP8SR8TUTwINV5eCZZjaewd1Jw/qFWkptdhdpcJRskidYtbTkmq6ffzc3w+hRCse6BtCQ=="
+  "sha256": "4f3d4dcd661310b6bcedd0e3bc484b0d82ca670e307bb319bc89cdfe0564ee1d",
+  "size": 23961249,
+  "signature": "wIFfm3Xwo0tDlnNtLDDpr+qs4z6mxNMrosrnLP4JfKaQjCa5T57TSEMkpQyw5YC7R4ogCHc0tIUy56gr2XloDw=="
 }
