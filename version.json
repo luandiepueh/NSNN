@@ -1,16 +1,19 @@
 {
-  "version": "NS1.0.15",
-  "release_date": "2026-12-22",
-  "download_url": "https://github.com/luandiepueh/NSNN/releases/download/NS1.0.15/NSNN_NS1.0.15.zip",
+  "version": "NS1.0.16",
+  "release_date": "2026-12-26",
+  "download_url": "https://github.com/luandiepueh/NSNN/releases/download/NS1.0.16/NSNN_NS1.0.16.zip",
   "changelog": [
-    "Hộp hỏi khi xóa, xác nhận mới trên toàn phần mềm: xóa có biểu tượng thùng rác, thao tác khó quay lại (ghi đè, khóa sổ, phục hồi…) có cảnh báo và con trỏ đứng sẵn ở nút Hủy; Esc để hủy",
-    "Menu: mở menu thì nền phía sau tối nhẹ cho dễ nhìn; menu Báo cáo chia theo nhóm, rê chuột vào nhóm thì hiện danh sách báo cáo bên phải; rê sang menu khác không còn hai khung đè nhau",
-    "Lương gọn hơn: tab chính và tab con cùng một hàng, số đợt chi hiện ngay trên tab; tiêu đề trang ngắn gọn",
-    "Trang chủ: tòa nhà dự toán thể hiện phần còn lại (tầng đặc = còn lại, nhãn “còn X%”), vượt dự toán tô màu cảnh báo; phần rút cho đối tượng khác ghi “Khác”",
-    "Công cụ, dụng cụ: nhập lại năm trước sau khi đã khai tồn đầu năm sau — đưa tồn đầu về năm làm việc, nhắc khi tồn cuối năm lệch số đã khai",
-    "Thuế TNCN: xem số liệu kê khai theo quý (số người, thu nhập chịu thuế, thuế đã khấu trừ) từ trang thuế cả năm"
+    "Dễ dùng hơn cho người mới: màn hình gọn, chỉ hiện ô cần thiết; phần giải thích dài chuyển thành hỏi đáp cuối trang, bấm nút (?) là mở đúng chỗ",
+    "Đơn vị một kế toán: “Lưu và duyệt” một nút; gom và ghi sổ mọi tháng một nút; sửa chứng từ đã vào chứng từ ghi sổ chỉ một bước",
+    "Lương: nạp sẵn mức lương cơ sở và tỷ lệ BHXH, BHYT, BHTN cho đơn vị chưa khai (đơn vị đã khai giữ nguyên, chỉ được nhắc mức còn thiếu — kế toán kiểm tra lại trước khi dùng); ô tích có trích nộp KPCĐ ở Khai báo đơn vị; ô chọn tháng cùng kiểu với ô ngày",
+    "Nhắc khi chi thu nhập, thưởng vượt phần nguồn được dùng vì còn khoản DP014; quỹ tiền thưởng nguồn 18 lấy quỹ lương theo số đã chi trên sổ khi tháng chưa có bảng lương",
+    "Công cụ, dụng cụ: từ chứng từ mua lập phiếu nhập hoặc giao thẳng nơi sử dụng, khai một lần; xuất dùng ghi chi phí đúng theo kinh phí của chứng từ mua",
+    "Cuối năm: khóa sổ theo năm (không khóa từng tháng), tự kiểm trước khi khóa và nói rõ còn việc gì; tải gói lưu trữ sổ, báo cáo cả năm",
+    "Báo cáo: bấm vào số để xem chứng từ gốc; Ctrl+K tìm được cả chứng từ; lịch sử chứng từ ghi rõ đã sửa gì",
+    "Trang chủ: thêm mục “Đang làm dở”; sổ tạm ứng có nút thanh toán trên từng dòng",
+    "Chứng từ: một ô Ngày, bấm “Tách ngày” khi ngày hạch toán khác ngày lập"
   ],
-  "sha256": "4f3d4dcd661310b6bcedd0e3bc484b0d82ca670e307bb319bc89cdfe0564ee1d",
-  "size": 23961249,
-  "signature": "wIFfm3Xwo0tDlnNtLDDpr+qs4z6mxNMrosrnLP4JfKaQjCa5T57TSEMkpQyw5YC7R4ogCHc0tIUy56gr2XloDw=="
+  "sha256": "2643714f3d75a2074fb21cf08a07349bdc9d0f18be867164b6c91291dc387854",
+  "size": 24147974,
+  "signature": "BuQXNwMlzJ9pJf6/JbN0zayopyiLnxQf7Ofbn2tQ1A6hizzaaZtE1IYEr//sK4DNqhX3f3Jf8zuzw4ymG41/Cg=="
 }

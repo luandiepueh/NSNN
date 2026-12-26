@@ -1,5 +1,20 @@
 [
   {
+    "version": "NS1.0.16",
+    "release_date": "2026-12-26",
+    "changelog": [
+      "Dễ dùng hơn cho người mới: màn hình gọn, chỉ hiện ô cần thiết; phần giải thích dài chuyển thành hỏi đáp cuối trang, bấm nút (?) là mở đúng chỗ",
+      "Đơn vị một kế toán: “Lưu và duyệt” một nút; gom và ghi sổ mọi tháng một nút; sửa chứng từ đã vào chứng từ ghi sổ chỉ một bước",
+      "Lương: nạp sẵn mức lương cơ sở và tỷ lệ BHXH, BHYT, BHTN cho đơn vị chưa khai (đơn vị đã khai giữ nguyên, chỉ được nhắc mức còn thiếu — kế toán kiểm tra lại trước khi dùng); ô tích có trích nộp KPCĐ ở Khai báo đơn vị; ô chọn tháng cùng kiểu với ô ngày",
+      "Nhắc khi chi thu nhập, thưởng vượt phần nguồn được dùng vì còn khoản DP014; quỹ tiền thưởng nguồn 18 lấy quỹ lương theo số đã chi trên sổ khi tháng chưa có bảng lương",
+      "Công cụ, dụng cụ: từ chứng từ mua lập phiếu nhập hoặc giao thẳng nơi sử dụng, khai một lần; xuất dùng ghi chi phí đúng theo kinh phí của chứng từ mua",
+      "Cuối năm: khóa sổ theo năm (không khóa từng tháng), tự kiểm trước khi khóa và nói rõ còn việc gì; tải gói lưu trữ sổ, báo cáo cả năm",
+      "Báo cáo: bấm vào số để xem chứng từ gốc; Ctrl+K tìm được cả chứng từ; lịch sử chứng từ ghi rõ đã sửa gì",
+      "Trang chủ: thêm mục “Đang làm dở”; sổ tạm ứng có nút thanh toán trên từng dòng",
+      "Chứng từ: một ô Ngày, bấm “Tách ngày” khi ngày hạch toán khác ngày lập"
+    ]
+  },
+  {
     "version": "NS1.0.15",
     "release_date": "2026-12-22",
     "changelog": [
