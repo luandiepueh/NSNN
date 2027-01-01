@@ -1,5 +1,20 @@
 [
   {
+    "version": "NS1.0.17",
+    "release_date": "2027-01-01",
+    "changelog": [
+      "Chứng từ nhập từ 01/01 đến 31/01 tự chọn niên độ năm trước (kỳ chỉnh lý); khoản của năm mới thì chọn lại niên độ. Năm trước đã khóa sổ thì ẩn lựa chọn này",
+      "Chi trong tháng chỉnh lý (lương, thu nhập tăng thêm, thưởng, mua tài sản, nộp thuế, thanh toán tạm ứng): chi phí và doanh thu ghi đúng vào năm trước",
+      "Nghiệp vụ mẫu: bảng chọn một màn hình nhóm theo nội dung, lọc theo nguồn 12, 13, 14, 18; bổ sung nhiều mẫu còn thiếu",
+      "Ô tiểu mục: bấm vào mở bảng chọn mã thường dùng, tìm được bằng từ thường gọi",
+      "Cuối năm: không khóa sổ được khi còn chứng từ chỉnh lý chưa duyệt; nhắc phải thu ngân sách còn treo; điền sẵn quyết định hủy, chuyển nguồn sau khi quyết toán được duyệt",
+      "Báo cáo: sửa B01, B02, B03 báo cáo tài chính trong một số trường hợp; sổ theo dõi dự toán S101-H tính cả dự toán giao ký trước ngày 01/01",
+      "Lương: nhắc mọi tháng chưa lập bảng lương, cảnh báo khi lương đã hạch toán bằng chứng từ khác, đối chiếu thuế TNCN năm với sổ",
+      "Giấy rút về tài khoản của đơn vị ghi đúng tài khoản tiền gửi nhận tiền",
+      "Sao lưu chia thư mục theo loại và theo tháng; có bản mới thì báo ngay trên Trang chủ"
+    ]
+  },
+  {
     "version": "NS1.0.16",
     "release_date": "2026-12-26",
     "changelog": [
