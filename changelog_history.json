@@ -1,5 +1,21 @@
 [
   {
+    "version": "NS1.0.18",
+    "release_date": "2027-01-02",
+    "changelog": [
+      "Hóa đơn: danh sách công ty, cửa hàng đã nhận chuyển khoản mà chưa nhập hóa đơn — nhập ngay trên bảng hoặc trên chứng từ đã duyệt, không phải mở lại chứng từ; khoản không cần hóa đơn thì đánh dấu để hết nhắc",
+      "Hóa đơn: thêm danh sách chuyển khoản trực tiếp cho cá nhân",
+      "Số dư đầu năm hiện số tạm tính khi năm trước chưa chốt, có ghi chú trên sổ, báo cáo, bản in và Excel",
+      "Đối chiếu Kho bạc Mẫu 26–29: bản in và Excel đúng mẫu, Mẫu 26 và 28 in giấy ngang; chỉ tách phần DP014 ở dòng có DP014",
+      "Lập bộ chứng từ chi trong tháng chỉnh lý: chọn được ngày chi, không còn tự lấy ngày 31/12; một bước lỗi thì không để lại chứng từ lẻ",
+      "Sao chép chứng từ tự dời tháng trong diễn giải và bỏ số hóa đơn cũ; tìm chứng từ không cần gõ dấu, tìm được theo số hóa đơn, mã số thuế, mã hồ sơ Kho bạc",
+      "Nhắc thêm: thuế TNCN quá hạn nộp, chứng từ tháng 01 chọn nhầm niên độ, số tài khoản người nhận khác lần trước",
+      "Mẫu thưởng định kỳ cuối năm dùng tiểu mục 6249; chi tinh giản biên chế, nghỉ hưu trước tuổi (8006) ghi Nợ 6111",
+      "Bản in: C2-10, B05 báo cáo tài chính, S104-H không còn tràn lề; B03 quyết toán không còn tách bảng qua nhiều trang",
+      "Màn hình nhỏ: hết cuộn ngang, ô mã chương và loại – khoản hiện đủ số"
+    ]
+  },
+  {
     "version": "NS1.0.17",
     "release_date": "2027-01-01",
     "changelog": [
